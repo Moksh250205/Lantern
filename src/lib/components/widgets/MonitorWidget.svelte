@@ -875,6 +875,10 @@
     grid-template-rows: repeat(var(--monitor-rows, 1), auto);
   }
 
+  .monitor-grid.system.auto-height .system-vitals {
+    --monitor-vitals-base-offset: 0px;
+  }
+
   .system-host-card {
     border: 0;
     border-radius: 0;
